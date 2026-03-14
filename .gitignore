@@ -1,0 +1,8 @@
+*.iml
+.idea/*
+.vscode/*
+!.idea/codeStyles/codeStyleConfig.xml
+!.idea/google-java-format.xml
+!.idea/.gitignore
+!.vscode/settings.json
+!.vscode/extensions.json
