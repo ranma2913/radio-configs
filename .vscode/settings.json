@@ -1,0 +1,13 @@
+{
+  "chat.tools.terminal.autoApprove": {
+    "base64": true,
+    "set": true,
+    "test": true,
+    "awk": true
+  },
+  "github.copilot.chat.commitMessageGeneration.instructions": [
+    {
+      "file": ".github/git-commit-instructions.md"
+    }
+  ]
+}
