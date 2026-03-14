@@ -1,0 +1,33 @@
+# radio-configs
+
+> Stock CHIRP-compatible radio channel configuration data for U.S. FRS/GMRS and MURS, with agent-focused workflow and validation guidance.
+
+This repository is data-first: there is no application runtime, package manager, or build system. The primary goal is preserving CSV schema correctness and channel data integrity. Use AGENTS.md for editing workflow, validation commands, and repository conventions.
+
+## Documentation
+
+- [AGENTS.md](AGENTS.md): Primary instructions for coding agents, including setup, workflow, validation, and PR guidance.
+- [Create AGENTS Prompt](.github/prompts/create-agentsmd.prompt.md): Prompt specification for generating and maintaining AGENTS.md.
+- [Create llms.txt Prompt](.github/prompts/create-llms.prompt.md): Prompt specification for generating llms.txt files.
+- [Create README Prompt](.github/prompts/create-readme.prompt.md): Prompt specification for creating a human-focused README.
+
+## Data Sets
+
+- [US FRS and GMRS Channels](chirp-stock-configs/US%20FRS%20and%20GMRS%20Channels.csv): Main stock channel table for U.S. FRS and GMRS channels.
+- [US MURS Channels](chirp-stock-configs/US%20MURS%20Channels.csv): Main stock channel table for U.S. MURS channels.
+
+## Specifications
+
+- [Context Engineering Instructions](.github/instructions/context-engineering.instructions.md): Project guidance for improving AI context quality.
+- [Prompt Authoring Instructions](.github/instructions/prompt.instructions.md): Standards for writing high-quality Copilot prompt files.
+- [Docs Update Instructions](.github/instructions/update-docs-on-code-change.instructions.md): Rules for keeping documentation synchronized with code or process changes.
+- [AI Safety Best Practices](.github/instructions/ai-prompt-engineering-safety-best-practices.instructions.md): Safety, bias, and responsible AI guidance for prompt and agent behavior.
+
+## Configuration
+
+- [VS Code Settings](.vscode/settings.json): Workspace terminal auto-approval settings used by the local workflow.
+- [Git Ignore Rules](.gitignore): Repository ignore rules relevant to editor and project metadata.
+
+## Optional
+
+- [IntelliJ Workspace Metadata](.idea/): Local IDE configuration files; generally not required for understanding radio channel data content.
